@@ -1,117 +1,145 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jaffer Hameed Akumalla | Senior Data Engineer</title>
+    <title>Jaffer Hameed Akumalla | Data Platform Engineer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
     <style>
-        :root { --primary: #0f172a; --accent: #3b82f6; --text: #334155; --light: #f8fafc; }
-        body { font-family: 'Inter', sans-serif; line-height: 1.6; color: var(--text); background: var(--light); margin: 0; }
-        .container { max-width: 900px; margin: 0 auto; padding: 40px 20px; }
-        
-        /* Header Section */
-        header { padding: 80px 0; border-bottom: 1px solid #e2e8f0; }
-        h1 { font-size: 3rem; margin: 0; color: var(--primary); letter-spacing: -1px; }
-        .subtitle { font-size: 1.5rem; color: var(--accent); font-weight: 400; margin-top: 10px; }
-        .contact-links { margin-top: 20px; display: flex; gap: 15px; flex-wrap: wrap; }
-        .contact-links a { color: var(--text); text-decoration: none; font-weight: 600; font-size: 0.9rem; }
-        .contact-links a:hover { color: var(--accent); }
-
-        /* Sections */
-        section { padding: 50px 0; }
-        h2 { font-size: 1.8rem; color: var(--primary); border-left: 4px solid var(--accent); padding-left: 15px; margin-bottom: 30px; }
-        
-        /* Skill Tags */
-        .skills-grid { display: flex; flex-wrap: wrap; gap: 10px; }
-        .skill-tag { background: #fff; border: 1px solid #e2e8f0; padding: 6px 14px; border-radius: 20px; font-size: 0.85rem; font-weight: 500; }
-
-        /* Experience Cards */
-        .card { background: #fff; border: 1px solid #e2e8f0; padding: 25px; border-radius: 12px; margin-bottom: 20px; box-shadow: 0 1px 3px rgba(0,0,0,0.05); }
-        .card h3 { margin: 0; color: var(--primary); }
-        .card .meta { color: var(--accent); font-size: 0.9rem; margin-bottom: 15px; display: block; }
-        .card ul { padding-left: 20px; }
-        .card li { margin-bottom: 8px; }
-
-        /* Contact Form */
-        form { display: grid; gap: 15px; background: #fff; padding: 30px; border-radius: 12px; border: 1px solid #e2e8f0; }
-        input, textarea { padding: 12px; border: 1px solid #e2e8h0; border-radius: 6px; width: 100%; box-sizing: border-box; }
-        button { background: var(--accent); color: white; padding: 12px 24px; border: none; border-radius: 6px; font-weight: 600; cursor: pointer; transition: 0.2s; }
-        button:hover { background: #2563eb; }
-
-        footer { text-align: center; padding: 40px; color: #94a3b8; font-size: 0.8rem; }
+        body { font-family: 'Inter', sans-serif; }
+        .gradient-text { background: linear-gradient(to right, #3b82f6, #06b6d4); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
     </style>
 </head>
-<body>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-blue-200">
 
-<div class="container">
-    <header>
-        <h1>Jaffer Hameed Akumalla</h1>
-        <div class="subtitle">Senior Data Engineer</div>
-        <div class="contact-links">
-            <a href="mailto:jafferhameed777@gmail.com">Email Me</a>
-            <a href="https://www.linkedin.com/in/jaffer-hameed-akumalla/" target="_blank">LinkedIn</a>
-            <a href="https://github.com/jafferhameed777" target="_blank">GitHub</a>
-            <span>London, UK</span>
+    <nav class="fixed w-full bg-white/80 backdrop-blur-md z-50 border-b border-slate-200">
+        <div class="max-w-5xl mx-auto px-6 py-4 flex justify-between items-center">
+            <span class="font-bold text-xl tracking-tight text-slate-900">JHA.</span>
+            <div class="space-x-6 text-sm font-semibold text-slate-600 hidden sm:block">
+                <a href="#about" class="hover:text-blue-600 transition">About</a>
+                <a href="#experience" class="hover:text-blue-600 transition">Experience</a>
+                <a href="#certifications" class="hover:text-blue-600 transition">Certifications</a>
+                <a href="#contact" class="hover:text-blue-600 transition">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="pt-32 pb-20 px-6 max-w-5xl mx-auto">
+        <h1 class="text-5xl md:text-7xl font-bold tracking-tight text-slate-900 mb-6">
+            Hi, I'm Jaffer. <br>
+            <span class="gradient-text">Senior Data Engineer.</span>
+        </h1>
+        <p class="text-xl text-slate-600 max-w-2xl leading-relaxed mb-8">
+            Designing, developing, and optimizing enterprise-scale data platforms and analytics solutions across Fintech, Banking, and Tech for over 13 years.
+        </p>
+        <div class="flex space-x-4">
+            <a href="#contact" class="bg-blue-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-700 transition shadow-lg shadow-blue-200">Get in touch</a>
+            <a href="https://www.linkedin.com/in/jaffer-hameed-akumalla/" target="_blank" class="bg-white text-slate-700 px-6 py-3 rounded-lg font-semibold border border-slate-200 hover:border-slate-300 hover:bg-slate-50 transition">LinkedIn</a>
+            <a href="https://github.com/jafferhameed777" target="_blank" class="bg-white text-slate-700 px-6 py-3 rounded-lg font-semibold border border-slate-200 hover:border-slate-300 hover:bg-slate-50 transition">GitHub</a>
         </div>
     </header>
 
-    <section id="summary">
-        <h2>Professional Summary</h2>
-        <p>Passionate Data Engineer with around 13 years of experience in Business Intelligence, Big Data, Cloud & Data Engineering. Expert in designing, developing, and optimizing enterprise-scale data platforms and analytics solutions.</p>
-    </section>
-
-    <section id="skills">
-        <h2>Technical Expertise</h2>
-        <div class="skills-grid">
-            <span class="skill-tag">SQL & Python</span>
-            <span class="skill-tag">AWS Glue & Lambda</span>
-            <span class="skill-tag">Snowflake</span>
-            <span class="skill-tag">PySpark</span>
-            <span class="skill-tag">Redshift</span>
-            <span class="skill-tag">dbt</span>
-            <span class="skill-tag">Terraform (IaC)</span>
-            <span class="skill-tag">Airflow</span>
-            <span class="skill-tag">GitHub Actions (CI/CD)</span>
+    <section id="about" class="py-16 bg-white border-y border-slate-200 px-6">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="text-3xl font-bold mb-8 text-slate-900">Technical Arsenal</h2>
+            <div class="flex flex-wrap gap-3">
+                <span class="px-4 py-2 bg-slate-100 text-slate-700 rounded-full text-sm font-semibold border border-slate-200">SQL & Python</span>
+                <span class="px-4 py-2 bg-slate-100 text-slate-700 rounded-full text-sm font-semibold border border-slate-200">AWS Glue, Lambda, EMR, S3</span>
+                <span class="px-4 py-2 bg-slate-100 text-slate-700 rounded-full text-sm font-semibold border border-slate-200">Snowflake & Redshift</span>
+                <span class="px-4 py-2 bg-slate-100 text-slate-700 rounded-full text-sm font-semibold border border-slate-200">dbt (Data Build Tool)</span>
+                <span class="px-4 py-2 bg-slate-100 text-slate-700 rounded-full text-sm font-semibold border border-slate-200">Terraform (IaC)</span>
+                <span class="px-4 py-2 bg-slate-100 text-slate-700 rounded-full text-sm font-semibold border border-slate-200">Apache Airflow</span>
+                <span class="px-4 py-2 bg-slate-100 text-slate-700 rounded-full text-sm font-semibold border border-slate-200">GitHub Actions (CI/CD)</span>
+            </div>
         </div>
     </section>
 
-    <section id="experience">
-        <h2>Key Experience</h2>
+    <section id="experience" class="py-20 px-6 max-w-5xl mx-auto">
+        <h2 class="text-3xl font-bold mb-10 text-slate-900">Experience Highlights</h2>
         
-        <div class="card">
-            <h3>Senior Data Engineer</h3>
-            <span class="meta">Apexx Global | April 2023 - Present</span>
-            <ul>
-                <li>Leading a Data Platform Team of 8 members across UK, India, and USA.</li>
-                <li>Architected and delivered a modern data platform from the ground up on Snowflake.</li>
-                <li>Implemented Change Data Capture (CDC) and event-driven pipeline architectures.</li>
-            </ul>
-        </div>
+        <div class="space-y-8">
+            <div class="p-8 bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-md transition">
+                <div class="flex flex-col md:flex-row md:justify-between md:items-center mb-4">
+                    <h3 class="text-xl font-bold text-slate-900">Senior Data Engineer</h3>
+                    <span class="text-sm font-semibold text-blue-600 bg-blue-50 px-3 py-1 rounded-full w-max mt-2 md:mt-0">April 2023 – Present</span>
+                </div>
+                <p class="text-slate-500 font-medium mb-4">Apexx Global | London, UK</p>
+                <ul class="list-disc list-inside text-slate-600 space-y-2">
+                    <li>Leading a Data Platform Team of 8 members across UK, India, and USA.</li>
+                    <li>Architected and delivered a modern data platform from the ground up on Snowflake.</li>
+                    <li>Implemented Change Data Capture (CDC) and event-driven pipeline architectures for near real-time reporting.</li>
+                </ul>
+            </div>
 
-        <div class="card">
-            <h3>Lead Data Engineer</h3>
-            <span class="meta">Inawisdom Limited | Oct 2022 - March 2023</span>
-            <ul>
-                <li>Designed a cloud-native reporting data warehouse for Chetwood Financial.</li>
-                <li>Built scalable ingestion pipelines using AWS Glue, Lambda, and S3.</li>
-            </ul>
+            <div class="p-8 bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-md transition">
+                <div class="flex flex-col md:flex-row md:justify-between md:items-center mb-4">
+                    <h3 class="text-xl font-bold text-slate-900">Lead Data Engineer</h3>
+                    <span class="text-sm font-semibold text-slate-600 bg-slate-100 px-3 py-1 rounded-full w-max mt-2 md:mt-0">Oct 2022 – March 2023</span>
+                </div>
+                <p class="text-slate-500 font-medium mb-4">Inawisdom Limited (Chetwood Financial) | UK</p>
+                <ul class="list-disc list-inside text-slate-600 space-y-2">
+                    <li>Designed and implemented a cloud-native reporting data warehouse on AWS.</li>
+                    <li>Built scalable and secure data ingestion pipelines using AWS Glue, Lambda, and S3.</li>
+                    <li>Designed data models and transformation logic using PySpark.</li>
+                </ul>
+            </div>
         </div>
     </section>
 
-    <section id="contact">
-        <h2>Get In Touch</h2>
-        <form action="https://formspree.io/f/xdalbajl" method="POST">
-            <input type="email" name="email" placeholder="Your Email Address" required>
-            <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
-            <button type="submit">Send Message</button>
+    <section id="certifications" class="py-16 bg-slate-900 text-white px-6">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="text-3xl font-bold mb-10">Certifications</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="p-6 bg-slate-800 rounded-xl border border-slate-700">
+                    <div class="text-blue-400 mb-2">
+                        <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                    </div>
+                    <h3 class="font-bold text-lg mb-1">AWS Certified Solutions Architect</h3>
+                    <p class="text-slate-400 text-sm">Professional</p>
+                </div>
+                <div class="p-6 bg-slate-800 rounded-xl border border-slate-700">
+                    <div class="text-blue-400 mb-2">
+                        <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                    </div>
+                    <h3 class="font-bold text-lg mb-1">AWS Certified Solutions Architect</h3>
+                    <p class="text-slate-400 text-sm">Associate</p>
+                </div>
+                <div class="p-6 bg-slate-800 rounded-xl border border-slate-700">
+                    <div class="text-blue-400 mb-2">
+                        <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                    </div>
+                    <h3 class="font-bold text-lg mb-1">Querying Microsoft SQL Server</h3>
+                    <p class="text-slate-400 text-sm">Microsoft</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-20 px-6 max-w-2xl mx-auto">
+        <div class="text-center mb-10">
+            <h2 class="text-3xl font-bold text-slate-900 mb-4">Let's Connect</h2>
+            <p class="text-slate-600">Interested in discussing data architecture, cloud platforms, or new opportunities? Drop me a message.</p>
+        </div>
+        
+        <form action="https://formspree.io/f/YOUR_FORMSPREE_ID" method="POST" class="space-y-4 bg-white p-8 rounded-2xl border border-slate-200 shadow-sm">
+            <div>
+                <label class="block text-sm font-semibold text-slate-700 mb-1">Email Address</label>
+                <input type="email" name="email" required class="w-full px-4 py-3 rounded-lg border border-slate-300 focus:ring-2 focus:ring-blue-600 focus:border-transparent outline-none transition" placeholder="you@company.com">
+            </div>
+            <div>
+                <label class="block text-sm font-semibold text-slate-700 mb-1">Message</label>
+                <textarea name="message" rows="4" required class="w-full px-4 py-3 rounded-lg border border-slate-300 focus:ring-2 focus:ring-blue-600 focus:border-transparent outline-none transition" placeholder="How can we work together?"></textarea>
+            </div>
+            <button type="submit" class="w-full bg-slate-900 text-white font-bold py-3 px-4 rounded-lg hover:bg-blue-600 transition duration-300">
+                Send Message
+            </button>
         </form>
     </section>
 
-    <footer>
-        &copy; 2026 Jaffer Hameed Akumalla. Built with GitHub Pages.
+    <footer class="bg-white border-t border-slate-200 py-8 text-center text-slate-500 text-sm">
+        <p>&copy; 2026 Jaffer Hameed Akumalla. Built with GitHub Pages.</p>
     </footer>
-</div>
 
 </body>
 </html>
